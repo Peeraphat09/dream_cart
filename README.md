@@ -8,6 +8,12 @@
 - **Cloud Storage:** รองรับการอัปโหลดรูปภาพสินค้าขึ้น Supabase Storage
 - **Full CRUD:** จัดการข้อมูลสินค้าได้ครบถ้วน (เพิ่ม, ดู, แก้ไขสถานะ, ลบ)
 
+## 📱 ภาพหน้าจอ (Screenshots)
+
+| หน้าหลัก (Main List) | เพิ่มสินค้า (Add Item) | แก้ไขข้อมูล (Edit Item) | ฐานข้อมูล (Supabase) |
+|:---:|:---:|:---:|:---:|
+| ![Main](screenshots/MainList.png) | ![Add](screenshots/AddItem.png) | ![Edit](screenshots/Edit.png) | ![Supabase](screenshots/SupabaseDashboard.png) |
+
 ## 🛠 Tech Stack
 
 - **Frontend:** Flutter (Dart)
