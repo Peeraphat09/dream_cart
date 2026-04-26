@@ -43,6 +43,7 @@ class _WishlistViewUiState extends State<WishlistViewUi> {
               backgroundColor: Colors.green,
             ),
           );
+          setState(() {});
         }
       },
       child: Container(
@@ -230,7 +231,11 @@ class _WishlistViewUiState extends State<WishlistViewUi> {
           Navigator.push<bool>(
             context,
             MaterialPageRoute(builder: (_) => const AddItemUi()),
-          );
+          ).then((value) {
+            if (value == true && mounted) {
+              setState(() {});
+            }
+          });
         },
         icon: const Icon(Icons.favorite_rounded, color: Colors.white),
         label: Text('Add to Wishlist',
